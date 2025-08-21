@@ -1,0 +1,122 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+}
+
+#app {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.level-select {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.level-button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.level-button:hover {
+    background-color: #eee;
+}
+
+#number-display {
+    font-size: 10em;
+    font-weight: bold;
+    margin: 100px 0;
+}
+
+#custom-mode-form div {
+    margin-bottom: 10px;
+}
+
+#custom-mode-form label {
+    display: inline-block;
+    width: 100px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.chart-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 200px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.chart-bar-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.chart-bar {
+    width: 30px;
+    background-color: #4CAF50;
+    border-radius: 5px 5px 0 0;
+    transition: height 0.5s ease-in-out;
+}
+
+.chart-label {
+    margin-top: 5px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.result-screen.correct {
+    position: relative;
+    overflow: hidden;
+}
+
+.petal-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.petal {
+    position: absolute;
+    top: -20px;
+    width: 10px;
+    height: 10px;
+    background-color: #ffc0cb;
+    border-radius: 50%;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
