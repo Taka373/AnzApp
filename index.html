@@ -3,101 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>フラッシュ暗算</title>
+    <title>AnzApp</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="app-container">
-        <header>
-            <h1 class="main-title">フラッシュ暗算</h1>
-            <button id="theme-toggle-button" class="theme-toggle">
-                <span class="icon-sun">☀️</span>
-                <span class="icon-moon">🌙</span>
-            </button>
-        </header>
-
-        <main id="app">
-            <!-- Screen: Home -->
-            <div id="home-screen" class="screen active">
-                <div class="screen-content">
-                    <h2 class="screen-title">モードを選んでね</h2>
-                    <div class="card-container">
-                        <div id="dan-kyu-mode" class="card">
-                            <h3>段・級モード</h3>
-                            <p>決められたレベルに挑戦！</p>
-                        </div>
-                        <div id="custom-mode" class="card">
-                            <h3>カスタムモード</h3>
-                            <p>自分で問題を作って練習！</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Screen: Custom Settings -->
-            <div id="settings-screen" class="screen">
-                <div class="screen-content">
-                    <h2 class="screen-title">カスタムモード設定</h2>
-                    <div class="settings-form">
-                        <div class="slider-group">
-                            <label for="digits-slider">桁数: <span id="digits-value">2</span>桁</label>
-                            <input type="range" id="digits-slider" min="1" max="4" value="2">
-                        </div>
-                        <div class="slider-group">
-                            <label for="count-slider">口数: <span id="count-value">10</span>口</label>
-                            <input type="range" id="count-slider" min="2" max="30" value="10">
-                        </div>
-                        <div class="slider-group">
-                            <label for="speed-slider">スピード: <span id="speed-value">1.2</span>秒</label>
-                            <input type="range" id="speed-slider" min="0.5" max="5" step="0.1" value="1.2">
-                        </div>
-                    </div>
-                    <div class="button-group">
-                        <button id="start-custom-game" class="button primary">スタート！</button>
-                        <button class="button back-button">もどる</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Screen: Game -->
-            <div id="game-screen" class="screen">
-                <div class="game-content">
-                    <div id="progress-bar-container">
-                        <div id="progress-bar"></div>
-                    </div>
-                    <div id="number-display-container">
-                        <div id="number-display">123</div>
-                    </div>
-                    <div id="input-container" class="hidden">
-                        <input type="number" id="answer-input" placeholder="こたえを入力">
-                        <button id="submit-answer" class="button primary">決定</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Screen: Result -->
-            <div id="result-screen" class="screen">
-                <div class="screen-content">
-                    <div id="confetti-container"></div>
-                    <h2 id="result-title" class="screen-title">よくできました！</h2>
-                    <div id="result-stats">
-                        <p>正解は: <span id="correct-answer"></span></p>
-                        <p>あなたの答え: <span id="user-answer"></span></p>
-                        <hr>
-                        <p>正答数: <span id="correct-count"></span> / <span id="total-count"></span></p>
-                        <p>正答率: <span id="accuracy-rate"></span>%</p>
-                    </div>
-                    <div class="button-group">
-                        <button id="retry-button" class="button primary">もう一回！</button>
-                        <button class="button back-button">ホームへ</button>
-                    </div>
-                </div>
-            </div>
-        </main>
-    </div>
+    <div id="app"></div>
     <script src="app.js"></script>
 </body>
 </html>
